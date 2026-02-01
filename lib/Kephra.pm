@@ -112,7 +112,7 @@ come actions with Ctrl+Shift+K.
 =head2 Search and Replace
 
 Kephra provides all the usual search and replace functions you expect.
-We made sure all is accessable via menu, searchbar and keyboard.
+We made sure all is accessible via menu, searchbar and keyboard.
 The searchbar expands to replacebar via Strg+Shift+F or the I<'='> button.
 There you can only search for the replace term and refert the current.
 Available options are: case sensitiv, words only, word starts, Regex, Wrap.
@@ -131,7 +131,7 @@ edit will be destination.
 
 =head2 Document
 
-If C<Soft Tabs> is activated, the Tab key will insert a number of space cahracters.
+If C<Soft Tabs> is activated, the Tab key will insert a number of space characters.
 The C<Indention Size> sets how many character this will be or how much visual space
 a tab character will take (also tab character will become visible when "whitespace"
 option in the I<View> menu is set on).
