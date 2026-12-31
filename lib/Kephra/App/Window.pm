@@ -2,6 +2,7 @@ use v5.12;
 use warnings;
 
 package Kephra::App::Window;
+use Wx;
 use base qw(Wx::Frame);
 
 use Kephra::App::Dialog;
